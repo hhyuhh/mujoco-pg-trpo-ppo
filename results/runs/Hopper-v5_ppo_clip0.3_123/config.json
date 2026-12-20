@@ -1,0 +1,58 @@
+{
+  "job": {
+    "id": "Hopper-v5_ppo_clip0.3_123",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 123,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.3
+  },
+  "params": {
+    "learning_rate": 0.0003,
+    "n_steps": 250,
+    "batch_size": 125,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "normalize_advantage": true,
+    "seed": 123,
+    "policy_kwargs": {
+      "net_arch": {
+        "pi": [
+          64,
+          64
+        ],
+        "vf": [
+          64,
+          64
+        ]
+      }
+    },
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "n_epochs": 10,
+    "max_grad_norm": 0.5,
+    "clip_range": 0.3
+  },
+  "platform": {
+    "python": "3.12.3",
+    "torch": "2.5.1+cu124",
+    "mujoco": "3.3.7",
+    "gymnasium": "1.2.2",
+    "sb3": "2.7.1",
+    "sb3_contrib": "2.7.1",
+    "numpy": "1.26.4",
+    "device": "cpu",
+    "threads": 1,
+    "gpu": null
+  },
+  "n_envs": 8,
+  "eval_interval": 50000,
+  "evaluation": "deterministic; periodic 1000000..1000004; final 2000000..2000009",
+  "normalize_obs": true,
+  "normalize_reward": true,
+  "norm_clip": 10.0,
+  "activation": "Tanh",
+  "distribution": "diagonal Gaussian; actions clipped by SB3 before env.step"
+}

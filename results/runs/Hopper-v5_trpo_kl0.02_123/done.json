@@ -1,0 +1,20 @@
+{
+  "id": "Hopper-v5_trpo_kl0.02_123",
+  "wall_s": 372.14942292124033,
+  "steps": 1000000,
+  "updates": 500,
+  "elapsed_s": 351.80233699828386,
+  "sample_s": 0.5093262493610382,
+  "update_s": 0.20724494755268097,
+  "kl": 0.05323841628337848,
+  "policy_std": 0.21722304821014404,
+  "gpu_memory_mib": 0.0,
+  "constraint_kl": 0.018295908011772524,
+  "line_search_ok": 1.0,
+  "train_return": 2599.2063245500003,
+  "train_length": 753.54,
+  "eval_return": 3450.411825854352,
+  "eval_std": 3.596682352832418,
+  "eval_episodes": 10,
+  "eval_s": 1.7227049693465233
+}

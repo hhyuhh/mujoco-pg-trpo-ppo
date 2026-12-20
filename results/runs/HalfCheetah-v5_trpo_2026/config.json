@@ -1,0 +1,60 @@
+{
+  "job": {
+    "id": "HalfCheetah-v5_trpo_2026",
+    "algo": "trpo",
+    "env": "HalfCheetah-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  "params": {
+    "learning_rate": 0.0003,
+    "n_steps": 250,
+    "batch_size": 125,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "normalize_advantage": true,
+    "seed": 2026,
+    "policy_kwargs": {
+      "net_arch": {
+        "pi": [
+          64,
+          64
+        ],
+        "vf": [
+          64,
+          64
+        ]
+      }
+    },
+    "target_kl": 0.01,
+    "n_critic_updates": 10,
+    "cg_max_steps": 15,
+    "sub_sampling_factor": 1,
+    "cg_damping": 0.1,
+    "line_search_max_iter": 10,
+    "line_search_shrinking_factor": 0.8
+  },
+  "platform": {
+    "python": "3.12.3",
+    "torch": "2.5.1+cu124",
+    "mujoco": "3.3.7",
+    "gymnasium": "1.2.2",
+    "sb3": "2.7.1",
+    "sb3_contrib": "2.7.1",
+    "numpy": "1.26.4",
+    "device": "cpu",
+    "threads": 1,
+    "gpu": null
+  },
+  "n_envs": 8,
+  "eval_interval": 50000,
+  "evaluation": "deterministic; periodic 1000000..1000004; final 2000000..2000009",
+  "normalize_obs": true,
+  "normalize_reward": true,
+  "norm_clip": 10.0,
+  "activation": "Tanh",
+  "distribution": "diagonal Gaussian; actions clipped by SB3 before env.step"
+}

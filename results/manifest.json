@@ -1,0 +1,522 @@
+[
+  {
+    "id": "Hopper-v5_pg_42",
+    "algo": "pg",
+    "env": "Hopper-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_42",
+    "algo": "trpo",
+    "env": "Hopper-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_42",
+    "algo": "ppo",
+    "env": "Hopper-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "HalfCheetah-v5_pg_42",
+    "algo": "pg",
+    "env": "HalfCheetah-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_trpo_42",
+    "algo": "trpo",
+    "env": "HalfCheetah-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_ppo_42",
+    "algo": "ppo",
+    "env": "HalfCheetah-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Walker2d-v5_pg_42",
+    "algo": "pg",
+    "env": "Walker2d-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_trpo_42",
+    "algo": "trpo",
+    "env": "Walker2d-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_ppo_42",
+    "algo": "ppo",
+    "env": "Walker2d-v5",
+    "seed": 42,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.005_42",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 42,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.005,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.02_42",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 42,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.02,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.1_42",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 42,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.1
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.3_42",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 42,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.3
+  },
+  {
+    "id": "Hopper-v5_pg_123",
+    "algo": "pg",
+    "env": "Hopper-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_123",
+    "algo": "trpo",
+    "env": "Hopper-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_123",
+    "algo": "ppo",
+    "env": "Hopper-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "HalfCheetah-v5_pg_123",
+    "algo": "pg",
+    "env": "HalfCheetah-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_trpo_123",
+    "algo": "trpo",
+    "env": "HalfCheetah-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_ppo_123",
+    "algo": "ppo",
+    "env": "HalfCheetah-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Walker2d-v5_pg_123",
+    "algo": "pg",
+    "env": "Walker2d-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_trpo_123",
+    "algo": "trpo",
+    "env": "Walker2d-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_ppo_123",
+    "algo": "ppo",
+    "env": "Walker2d-v5",
+    "seed": 123,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.005_123",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 123,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.005,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.02_123",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 123,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.02,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.1_123",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 123,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.1
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.3_123",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 123,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.3
+  },
+  {
+    "id": "Hopper-v5_pg_2026",
+    "algo": "pg",
+    "env": "Hopper-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_2026",
+    "algo": "trpo",
+    "env": "Hopper-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_2026",
+    "algo": "ppo",
+    "env": "Hopper-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "HalfCheetah-v5_pg_2026",
+    "algo": "pg",
+    "env": "HalfCheetah-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_trpo_2026",
+    "algo": "trpo",
+    "env": "HalfCheetah-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_ppo_2026",
+    "algo": "ppo",
+    "env": "HalfCheetah-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Walker2d-v5_pg_2026",
+    "algo": "pg",
+    "env": "Walker2d-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_trpo_2026",
+    "algo": "trpo",
+    "env": "Walker2d-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_ppo_2026",
+    "algo": "ppo",
+    "env": "Walker2d-v5",
+    "seed": 2026,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.005_2026",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 2026,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.005,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.02_2026",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 2026,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.02,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.1_2026",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 2026,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.1
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.3_2026",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 2026,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.3
+  },
+  {
+    "id": "Hopper-v5_pg_3407",
+    "algo": "pg",
+    "env": "Hopper-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_3407",
+    "algo": "trpo",
+    "env": "Hopper-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_3407",
+    "algo": "ppo",
+    "env": "Hopper-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "HalfCheetah-v5_pg_3407",
+    "algo": "pg",
+    "env": "HalfCheetah-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_trpo_3407",
+    "algo": "trpo",
+    "env": "HalfCheetah-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "HalfCheetah-v5_ppo_3407",
+    "algo": "ppo",
+    "env": "HalfCheetah-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Walker2d-v5_pg_3407",
+    "algo": "pg",
+    "env": "Walker2d-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_trpo_3407",
+    "algo": "trpo",
+    "env": "Walker2d-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": 0.01,
+    "clip": null
+  },
+  {
+    "id": "Walker2d-v5_ppo_3407",
+    "algo": "ppo",
+    "env": "Walker2d-v5",
+    "seed": 3407,
+    "group": "main",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.2
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.005_3407",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 3407,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.005,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_trpo_kl0.02_3407",
+    "env": "Hopper-v5",
+    "algo": "trpo",
+    "seed": 3407,
+    "group": "kl",
+    "steps": 1000000,
+    "kl": 0.02,
+    "clip": null
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.1_3407",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 3407,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.1
+  },
+  {
+    "id": "Hopper-v5_ppo_clip0.3_3407",
+    "env": "Hopper-v5",
+    "algo": "ppo",
+    "seed": 3407,
+    "group": "clip",
+    "steps": 1000000,
+    "kl": null,
+    "clip": 0.3
+  }
+]

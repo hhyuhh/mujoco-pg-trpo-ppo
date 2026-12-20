@@ -1,0 +1,20 @@
+{
+  "id": "Walker2d-v5_trpo_3407",
+  "wall_s": 401.5029818043113,
+  "steps": 1000000,
+  "updates": 500,
+  "elapsed_s": 383.52848037332296,
+  "sample_s": 0.5440552905201912,
+  "update_s": 0.22127606719732285,
+  "kl": 0.03820527712604145,
+  "policy_std": 0.3777249753475189,
+  "gpu_memory_mib": 0.0,
+  "constraint_kl": 0.0062564231995011635,
+  "line_search_ok": 1.0,
+  "train_return": 3766.0704669399997,
+  "train_length": 868.05,
+  "eval_return": 4255.761494299892,
+  "eval_std": 559.7477033005875,
+  "eval_episodes": 10,
+  "eval_s": 1.917075589299202
+}

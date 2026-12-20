@@ -1,0 +1,20 @@
+{
+  "id": "HalfCheetah-v5_trpo_42",
+  "wall_s": 274.09783098101616,
+  "steps": 1000000,
+  "updates": 500,
+  "elapsed_s": 262.02629539370537,
+  "sample_s": 0.3020079731941223,
+  "update_s": 0.21219104528427124,
+  "kl": 0.05529935916666321,
+  "policy_std": 0.18669502437114716,
+  "gpu_memory_mib": 0.0,
+  "constraint_kl": 0.009187544661691284,
+  "line_search_ok": 1.0,
+  "train_return": 4239.52100317,
+  "train_length": 1000.0,
+  "eval_return": 5051.198287094499,
+  "eval_std": 94.72611611849626,
+  "eval_episodes": 10,
+  "eval_s": 0.845414012670517
+}
